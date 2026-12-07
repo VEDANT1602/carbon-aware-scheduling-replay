@@ -13,7 +13,7 @@ The trace gives start times. Submission times and permission to delay a particul
 
 Run `python study/scripts/summarize_seasonal.py` to pool the checked-in weekly results offline. It counts each allocation once per policy and divides summed savings by the all-job baseline. To replay the scheduling decisions from the ARCHER2 inputs, use the [seasonal reproduction instructions](study/README.md). The older root-level script uses an ELB request trace.
 
-Scheduling study by Vedant Thaker, Independent Researcher, Jeffersonville, Indiana, USA. Revised November 24, 2026. [Preparation record](study/PREPARATION.md)
+Scheduling study by Vedant Thaker. [Edition history](study/PREPARATION.md) · [Technical-report catalog](https://github.com/VEDANT1602/research-library/blob/main/CATALOG.md)
 
 [Paper (PDF)](manuscript.pdf) · [Editable text](manuscript.md) · [Methods and study files](study/README.md) · [Manuscript history](study/VERSION.md)
 
